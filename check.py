@@ -1,4 +1,3 @@
-```
 def check_story(story):
     errors = []
 
@@ -14,4 +13,4 @@ def check_story(story):
             errors.append("slide " + str(index) + ": media_url is missing")
 
     return errors
-```
+
